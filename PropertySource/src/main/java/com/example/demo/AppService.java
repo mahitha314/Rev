@@ -1,0 +1,17 @@
+package com.example.demo;
+
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.stereotype.Service;
+
+@Service
+public class AppService {
+	@Value("${app.name}")
+ private String name;
+	@Value("${app.version}")
+	private String version;
+	@Value("${app.owner}")
+	private String owner;
+	public String getAppInfo() {
+		return "App"+name+"version"+version+"owner"+owner;
+	}
+}
